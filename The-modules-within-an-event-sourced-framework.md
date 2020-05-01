@@ -18,5 +18,10 @@ As a basis an Event Sourced system needs:
 * Process Managers/Saga's
 * Middleware Container for packing aggregates within processes
 
+Our most important challenges are;
+Decoupling,
+Speed,
+Consistency/Eventual Consistency
+
 
 
