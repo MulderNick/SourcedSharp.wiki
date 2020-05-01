@@ -19,9 +19,9 @@ As a basis an Event Sourced system needs:
 * Middleware Container for packing aggregates within processes
 
 Our most important challenges are;
-Decoupling,
-Speed,
-Consistency/Eventual Consistency
+* Decoupling,
+* Speed,
+* Consistency/Eventual Consistency
 
 
 
