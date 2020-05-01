@@ -6,6 +6,7 @@ As a basis an Event Sourced system needs:
 * Queries
 * Unit of Work
 * Command Handlers
+* Query Handlers
 * Aggregate
 * Projections
 * Projectors
