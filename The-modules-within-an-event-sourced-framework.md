@@ -15,7 +15,7 @@ As a basis an Event Sourced system needs:
 * Event store
 * Database
 * Process Managers/Saga's
-* Middleware for packing aggregates within processes
+* Middleware Container for packing aggregates within processes
 
 
 
