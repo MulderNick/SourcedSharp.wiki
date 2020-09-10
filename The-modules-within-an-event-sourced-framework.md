@@ -16,7 +16,7 @@ As a basis an Event Sourced system needs:
 * Event store
 * Database
 * Process Managers/Saga's
-* Middleware Container for packing aggregates within processes
+* Idea: Middleware Container for packing aggregates within processes
 
 Our most important challenges are;
 * Decoupling,
